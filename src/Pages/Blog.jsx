@@ -37,7 +37,7 @@ const Blog = () => {
           {loadingMore &&
             Array.from({ length: 3 }).map((_, index) => (
               <CardSkeleton key={`loading-${index}`} />
-            ))}
+            ))} 
           {/* skeleton loader on load more pagination */}
         </div>
       </InfiniteScroll>

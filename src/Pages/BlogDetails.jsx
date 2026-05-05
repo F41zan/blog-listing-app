@@ -16,6 +16,7 @@ const BlogDetails = () => {
     const fetchPosts = async () => {
       setLoading(true);
       setError(null); 
+      let timer;
       try {
         const res = await axios.get(postEndPoint);
         setAllPosts(res.data);
