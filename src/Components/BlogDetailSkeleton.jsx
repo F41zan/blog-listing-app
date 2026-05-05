@@ -11,11 +11,11 @@ const BlogDetailSkeleton = () => {
         </div>
       </div>
 
-      <div className="p-[20px]">
-        <div className="lg:px-[10%]">
-          <div className="h-[300px] md:h-[450px] w-full bg-gray-300 rounded-lg mt-[-40px]"></div>
+      <div className="p-[30px] ">
+        <div className="lg:px-[10%] ">
+          <div className=" max-[400px]:h-50 h-60 max-[400px]:mt-0 md:px-[5%]  md:h-[450px] w-full bg-gray-300 rounded-lg mt-[-40px]"></div>
 
-          <div className="pt-10 px-[5%] space-y-4">
+          <div className="pt-10 px-[10%] space-y-4">
             <div className="h-6 bg-gray-300 rounded w-full"></div>
             <div className="h-6 bg-gray-300 rounded w-5/6"></div>
             <div className="h-6 bg-gray-300 rounded w-4/6"></div>

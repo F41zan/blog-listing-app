@@ -18,7 +18,7 @@ const Card = ({ post }) => {
         </div>
         <div className="p-[25px] md:flex md:flex-col  md:h-[250px] md:justify-between">
           <div>
-            <h2 className="head text-[16px] lg:text-[22px] font-outfit font-light">
+            <h2 className="head text-[16px] md:text-[18px] lg:text-[20px] font-outfit font-light">
               {title?.charAt(0).toUpperCase() + title.slice(1)}
             </h2>
           </div>

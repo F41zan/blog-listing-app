@@ -12,7 +12,7 @@ const BlogDetails = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState();
   const { slug } = useParams();
-  
+
   useEffect(() => {
     const fetchPosts = async () => {
       setLoading(true);
@@ -56,7 +56,7 @@ const BlogDetails = () => {
 
       <div className="p-[20px]">
         <div className="lg:px-[10%] ">
-          <div className="max-[400]:h-50 w-full object-cover overflow-hidden min-[400px]:mt-[-65px] z-20 min-[400px]:px-[5%]">
+          <div className="w-full object-cover overflow-hidden min-[400px]:mt-[-65px] z-20 min-[400px]:px-[5%]">
             <img
               src={`https://picsum.photos/seed/${blog.id}/600/400`}
               // i used here seed bcoz i want to show every time a same img on a particular post
