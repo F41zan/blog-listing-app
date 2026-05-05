@@ -12,18 +12,18 @@ const BlogDetails = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState();
   const { slug } = useParams();
+  
   useEffect(() => {
     const fetchPosts = async () => {
       setLoading(true);
-      setError(null); 
-      let timer;
+      setError(null);
       try {
         const res = await axios.get(postEndPoint);
         setAllPosts(res.data);
       } catch (err) {
         setError(err);
       } finally {
-        timer = setTimeout(() => {
+        setTimeout(() => {
           setLoading(false);
         }, 200);
       }
@@ -31,7 +31,6 @@ const BlogDetails = () => {
 
     fetchPosts();
 
-    return () => clearTimeout(timer);
   }, [slug]);
 
   const blog = allPost.find((post) => generateSlug(post.title) === slug);

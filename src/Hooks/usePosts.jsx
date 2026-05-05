@@ -16,7 +16,6 @@ const usePosts = () => {
       setLoadingMore(true);
     }
     setError(null);
-    let timer
     try {
       const res = await axios.get(
         `${postEndPoint}?_page=${pageNumber}&_limit=6`,
@@ -29,13 +28,12 @@ const usePosts = () => {
     } catch (err) {
       setError(err.message);
     } finally {
-      timer = setTimeout(() => {
+      setTimeout(() => {
         setLoading(false);
         setLoadingMore(false);
       }, 200); //added delay to fetch api takes time so skeleton will be visible
     }
 
-    return () => clearTimeout(timer);
   };
 
   useEffect(() => {
